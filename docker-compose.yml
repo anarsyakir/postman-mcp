@@ -1,0 +1,9 @@
+services:
+  postman-mcp:
+    build: .
+    environment:
+      POSTMAN_BASE_URL: ${POSTMAN_BASE_URL:-https://api.getpostman.com}
+      POSTMAN_API_KEY: ${POSTMAN_API_KEY}
+      DEFAULT_WORKSPACE_ID: ${DEFAULT_WORKSPACE_ID:-}
+    stdin_open: true
+    tty: true
